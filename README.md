@@ -20,7 +20,20 @@ DistilBERT performs best because it is pre-trained on a large corpus and uses se
 - `app.py`: Streamlit app
 - `requirements.txt`: dependencies
 - `cm_*.png`: confusion matrices
+## App Screenshots
 
+LSTM:
+
+![LSTM prediction](app_lstm_1.jpg)
+![LSTM probabilities](app_lstm_2.jpg)
+
+Simple RNN:
+
+![RNN prediction](app_rnn.jpg)
+
+DistilBERT:
+
+![DistilBERT prediction](app_bert.jpg)
 ## Run the app
 The trained models are not included because of their size (about 290 MB). Download `saved_models` from: https://drive.google.com/file/d/1yb0aegYAAiL58xxdXekxLV6ysj8kZ4Xj/view?usp=sharing 
 
