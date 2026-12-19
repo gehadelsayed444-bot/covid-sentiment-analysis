@@ -22,7 +22,7 @@ DistilBERT performs best because it is pre-trained on a large corpus and uses se
 - `cm_*.png`: confusion matrices
 
 ## Run the app
-The trained models are not included because of their size (about 290 MB). Download `saved_models` from: <PUT-GOOGLE-DRIVE-LINK-HERE>
+The trained models are not included because of their size (about 290 MB). Download `saved_models` from: https://drive.google.com/file/d/1yb0aegYAAiL58xxdXekxLV6ysj8kZ4Xj/view?usp=sharing 
 
 Place the `saved_models` folder next to `app.py`, then run (Python 3.12 recommended):
 
